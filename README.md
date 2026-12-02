@@ -1,59 +1,41 @@
-<h1 align="center">Hi 👋, I'm Dr. Aijaz</h1>
-<h3 align="center">A Research Scholar from Indian Institute of Science Bangalore, India.</h3>
+<h1 align="center">Hi 👋, I'm Dr. Mohd Aijaz Siddiqui</h1>
+<h3 align="center">Programme Leader · UAV Systems · Human-Centred Engineering</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=digitalaijaz&label=Profile%20views&color=0e75b6&style=flat" alt="digitalaijaz" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=digitalaijaz" alt="digitalaijaz" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/digitalaijaz" target="blank"><img src="https://img.shields.io/twitter/follow/digitalaijaz?logo=twitter&style=for-the-badge" alt="digitalaijaz" /></a> </p>
-
-- 🔭 I’m currently working on **Cognition Modeling in Digital Humans**
-
-- 🌱 I’m currently learning **Python and OpenGL**
-
-- 💬 Ask me about **Non-linear Optimization and Computational Geometry**
-
-- 📫 How to reach me **aijaz@iisc.ac.in**
-
-- ⚡ Fun fact **I do card magic.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/digitalaijaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="digitalaijaz" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/eraijaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="eraijaz" height="30" width="40" /></a>
-<a href="https://fb.com/eraijaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="eraijaz" height="30" width="40" /></a>
-<a href="https://instagram.com/digital_aijaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="digital_aijaz" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/@aijazsiddiqui1721" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@aijazsiddiqui1721" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://digitalaijaz.github.io/Website/"><img src="https://img.shields.io/badge/Website-digitalaijaz.github.io-1f7a5c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/eraijaz/"><img src="https://img.shields.io/badge/LinkedIn-eraijaz-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:visionaijaz@gmail.com"><img src="https://img.shields.io/badge/Email-visionaijaz%40gmail.com-c5221f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<h3 align="left">Proficiency of Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
-<a href="https://matplotlib.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://matplotlib.org/stable/_static/logo2_compressed.svg" alt="matplotlib" width="100" height="40"/> 
-</a>
-<a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://user-images.githubusercontent.com/50221806/86498201-a8bd8680-bd39-11ea-9d08-66b610a8dc01.png" alt="numpy" width="50" height="40"/>  </a>
-<a href="https://www.opengl.org/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/digitalAijaz/digitalAijaz/blob/main/OpenGL.png" alt="opengl" width="70" height="40"/>
-</a>
-<a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a>
-<a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-<a href="https://inkscape.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Inkscape_Logo.svg" alt="inkscape" width="40" height="40"/> </a>
-<a href="https://www.latex-project.org/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/LaTeX_logo.svg" alt="latex" width="35" height="30"/>
-</a>
-<a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a>
- </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=digitalaijaz&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
+I lead teams that turn engineering ideas into working systems. Today that is a national drone programme at
+**IIT (ISM) Dhanbad**; before that, a PhD at **IISc Bangalore** and seven years in power plant operations and heavy
+fabrication at **SAIL–DVC (BPSCL)** and **Larsen & Toubro**.
+
+- 🚁 **Now:** Project Leader, MeitY-SwaYaan drone programme, Drone Electronics Lab, IIT (ISM) Dhanbad
+- 🎓 **PhD, IISc Bangalore (2026):** *Unified Effort Measure for Natural Posturing of Digital Humans*
+- 🛠️ **My team built in 2026:** a gesture-controlled drone, a hybrid VTOL airframe, a custom STM32 flight controller and a propulsion design tool
+- 💻 **For fun:** [AijazLabs](https://digitalaijaz.github.io/Website/apps.html), a set of free Windows apps (PDF editor, video editor, password manager, file search and more)
+- 💬 **Ask me about:** UAV systems, digital human modelling, non-linear optimisation, computational geometry
+- ⚡ **Fun fact:** I do card magic
+
+### 🧰 Tools I use
+
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/MATLAB-e16737?style=flat-square" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt" />
+  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/ArduPilot-333333?style=flat-square" alt="ArduPilot" />
+  <img src="https://img.shields.io/badge/INAV-333333?style=flat-square" alt="INAV" />
+  <img src="https://img.shields.io/badge/Fusion_360-F37C22?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" />
+  <img src="https://img.shields.io/badge/Siemens_NX-009999?style=flat-square&logo=siemens&logoColor=white" alt="Siemens NX" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
 </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=digitalaijaz&show_icons=true&locale=en&layout=compact" alt="digitalaijaz" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=digitalaijaz&show_icons=true&locale=en" alt="digitalaijaz" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=digitalaijaz&" alt="digitalaijaz" /></p>
